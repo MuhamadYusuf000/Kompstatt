@@ -52,3 +52,21 @@ for (i in 1:length(nilai)) {
   
   print(paste(i, "- Nilai:", nilai[i], "- Grade:", grade))
 }
+
+# Cari bilangan terbesar
+p <- 45
+q <- 78
+r <- 62
+if (p > q) {
+  if (p > r) {
+    print("p merupakan bilangan terbesar")
+  } else {
+    print("r merupakan bilangan terbesar")
+  }
+} else {
+  if (q > r) {
+    print("q merupakan bilangan terbesar")
+  } else {
+    print("r merupakan bilangan terbesar")
+  }
+}
