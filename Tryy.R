@@ -16,3 +16,39 @@ stripchart(airquality$Ozone,
            xlab = "Parts Per Billion",
            ylab = "Ozone",
            col = "orange")
+
+titanic_data <- matrix(
+  c(122, 203, 167, 118, 528, 178, 673, 212),
+  nrow = 2, ncol = 4
+)
+
+# Bar plot
+barplot(titanic_data,
+        main = "Survival of Each Class",
+        xlab = "Class",
+        ylab = "Total",
+        names.arg = c("1st", "2nd", "3rd", "Crew"),
+        col = c("red", "green"))
+
+legend("topleft",
+       c("Not survived", "Survived"),
+       fill = c("red", "green"))
+
+# nilai
+nilai <- sample(1:100, 100, replace = TRUE)
+
+for (i in 1:length(nilai)) {
+  if (nilai[i] >= 90) {
+    grade <- "A"
+  } else if (nilai[i] >= 80) {
+    grade <- "B"
+  } else if (nilai[i] >= 70) {
+    grade <- "C"
+  } else if (nilai[i] >= 60) {
+    grade <- "D"
+  } else {
+    grade <- "E"
+  }
+  
+  print(paste(i, "- Nilai:", nilai[i], "- Grade:", grade))
+}
